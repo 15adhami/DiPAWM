@@ -1,0 +1,7 @@
+numpy>=1.24,<2
+accelerate
+diffusers
+lmdb
+pillow
+pytest
+timm
